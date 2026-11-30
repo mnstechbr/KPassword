@@ -166,3 +166,11 @@ O GitHub Actions verifica Windows e Fedora separadamente, incluindo vetores inde
 [Arquitetura](docs/ARCHITECTURE.md) · [Segurança](docs/SECURITY.md) · [Guia de uso](docs/USER_GUIDE.md) · [Fedora](docs/FEDORA_NATIVE.md) · [Integração de APIs](docs/integrations/CLAUDE.md) · [Publicação](docs/RELEASE_CHECKLIST.md)
 
 O suporte Fedora acrescenta uma plataforma à base existente. As funções Windows, seus instaladores e os formatos de cofres são preservados. Testes e limites conhecidos constam nas notas de cada release; testes de build Windows não equivalem a teste visual num computador Windows.
+
+## Licença
+
+Copyright (C) 2026 Jean Vitor.
+
+O KPassword é software livre, distribuído sob a [GNU General Public License v3.0](LICENSE) (GPL-3.0-only). Você pode usar, estudar, modificar e redistribuir o código; versões modificadas distribuídas precisam manter a mesma licença e publicar o código-fonte. O programa é fornecido sem garantia.
+
+Para usar o código em um produto fechado, sem as obrigações da GPL, entre em contato para uma licença comercial separada.

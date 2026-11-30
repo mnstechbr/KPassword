@@ -2,7 +2,8 @@
 name = "kpassword"
 version = "1.9.0"
 description = "KPassword"
-authors = ["Jean Silva"]
+authors = ["Jean Vitor"]
+license = "GPL-3.0-only"
 edition = "2021"
 
 [lib]
